@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SBI Bank App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bank-container">
+    <h1>💳 SBI Bank</h1>
+    <div id="login">
+      <p>Enter PIN:</p>
+      <input type="password" id="pinInput" maxlength="4">
+      <button onclick="login()">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <div id="menu" style="display:none;">
+      <button onclick="checkBalance()">Check Balance</button>
+      <button onclick="showDeposit()">Deposit</button>
+      <button onclick="showWithdraw()">Withdraw</button>
+      <button onclick="showChangePin()">Change PIN</button>
+      <button onclick="logout()">Exit</button>
+      <div id="operation"></div>
+      <p id="message"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
